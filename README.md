@@ -1,8 +1,22 @@
 # Hi, I'm Hugo
 
-I'm a full-stack developer based in Portland, Oregon, building developer tools, automation systems, SaaS applications, mobile products, and interactive web experiences.
+I'm an open-source contributor and full-stack developer based in Portland, Oregon. I build developer tools, automation systems, SaaS applications, mobile products, and interactive web experiences.
 
-My primary stack is TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, and PostgreSQL. I'm also developing hands-on experience in applied AI engineering through open-source contributions and practical projects.
+My primary stack is TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, and PostgreSQL. I'm expanding my Python and Go experience through carefully tested open-source contributions and original projects.
+
+## Selected Open-Source Work
+
+- [Google SBSim #176](https://github.com/google/sbsim/pull/176) — preserved MkDocs-specific syntax during Markdown formatting, with regression coverage and locally built documentation verification.
+- [Grafana Pathfinder #1606](https://github.com/grafana/grafana-pathfinder-app/pull/1606) — fixed block-editor data loss when switching step types.
+- [Munus #24](https://github.com/jabbott-iii/Munus/pull/24) — ensured the SQLite database honors the configured `MUNUS_DB_PATH`.
+- [AWS Stickler #183](https://github.com/awslabs/stickler/pull/183) — removed duplicated structured-field logic from a Python evaluation library.
+- [Microsoft PyRIT #2282](https://github.com/microsoft/PyRIT/pull/2282) — improved navigation between API examples and reference documentation.
+- [Equinor Fusion #5111](https://github.com/equinor/fusion-framework/pull/5111) — improved bookmark loading-state behavior.
+
+## Projects
+
+- [Contribution Journal](https://github.com/hugosmoreira/contribution-journal) — turns public pull-request evidence into editable contribution timelines, problem-solution maps, and review stories.
+- [Qwen3.8-27B multi-machine benchmark](https://github.com/hugosmoreira/qwen38-27b-multi-machine-benchmark-comparison) — provides a reproducible, evidence-backed comparison of GGUF inference across independently measured machines.
 
 ## AI Engineering
 
@@ -40,4 +54,4 @@ My focus is on connecting AI models to useful products, tools, and well-tested s
 
 ## Opportunities
 
-I'm open to full-stack and junior applied AI engineering roles, open-source collaboration, and product-development opportunities.
+I'm open to software engineering, developer tooling, applied AI, open-source collaboration, and product-development opportunities.
