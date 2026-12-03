@@ -1,57 +1,54 @@
-# Hi, I'm Hugo
+# Hugo Moreira
 
-I'm an open-source contributor and full-stack developer based in Portland, Oregon. I build developer tools, automation systems, SaaS applications, mobile products, and interactive web experiences.
+**Applied AI Engineer | Security Researcher | Software Engineer | Open-Source Contributor**
 
-My primary stack is TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, and PostgreSQL. I'm expanding my Python and Go experience through carefully tested open-source contributions and original projects.
+I build and evaluate AI-powered software, contribute to open-source tooling, and develop public-interest technology. I’m based in Portland, Oregon, where my experience in housing services informs how I design tools around the information people need to act.
 
-## Selected Open-Source Work
+## Current work
 
-- [Google SBSim #176](https://github.com/google/sbsim/pull/176) — preserved MkDocs-specific syntax during Markdown formatting, with regression coverage and locally built documentation verification.
-- [Grafana Pathfinder #1606](https://github.com/grafana/grafana-pathfinder-app/pull/1606) — fixed block-editor data loss when switching step types.
-- [Munus #24](https://github.com/jabbott-iii/Munus/pull/24) — ensured the SQLite database honors the configured `MUNUS_DB_PATH`.
-- [AWS Stickler #183](https://github.com/awslabs/stickler/pull/183) — removed duplicated structured-field logic from a Python evaluation library.
-- [Microsoft PyRIT #2282](https://github.com/microsoft/PyRIT/pull/2282) — improved navigation between API examples and reference documentation.
-- [Equinor Fusion #5111](https://github.com/equinor/fusion-framework/pull/5111) — improved bookmark loading-state behavior.
+- **Applied AI** — I integrate cloud and local models and build evaluation workflows that preserve artifacts and make results reproducible.
+- **Security research** — I conduct AI-assisted security assessments and build defensive controls for application authorization, generated artifacts, and evaluation infrastructure.
+- **Public-interest software** — I build Housing Navigator and explore how automation and accessible interfaces can improve access to public services.
+
+## Open-source contributions
+
+Through December 3, 2026, my GitHub profile showed **1,540 contributions** for the year. I opened **65 upstream pull requests across 44 public repositories** in 2026, including **37 merged**, **22 open**, and **6 closed without a merge**. My all-time public upstream record is **77 pull requests**, including **49 merged**. [GitHub contribution calendar](https://github.com/users/hugosmoreira/contributions?from=2026-01-01&to=2026-12-31) · [Public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Ahugosmoreira&type=pullrequests)
+
+### Selected merged work
+
+- **MCP TypeScript SDK** — Preserved exact OAuth resource identifiers through authorization and token requests, with regression coverage. [#2581](https://github.com/modelcontextprotocol/typescript-sdk/pull/2581)
+- **AWS Labs Stickler** — Improved structured evaluation reports so rejected list elements show indexed comparison results aligned with scoring. [#364](https://github.com/awslabs/stickler/pull/364)
+- **llm-d Router** — Added structured Helm configuration for inference scheduling plugins, with regression checks for gateway and standalone deployments. [#2620](https://github.com/llm-d/llm-d-router/pull/2620)
+- **Google ADK Web** — Fixed premature form submissions when users press Enter to confirm text composed with an input method editor. [#471](https://github.com/google/adk-web/pull/471)
+- **OpenBench** — Made evaluation analysis commands infer report formats from output filenames, with regression tests across Linux and Windows. [#169](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/169) · [#174](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/174)
+- **Microsoft PyRIT** — Built automatic backlinks from the Python API reference to examples in guides and notebooks. [#2282](https://github.com/microsoft/PyRIT/pull/2282)
+- **Grafana Pathfinder** — Preserved step text when switching block types in the editor. [#1606](https://github.com/grafana/grafana-pathfinder-app/pull/1606)
+
+Open proposals include compact prompt-schema export in Genkit and Ollama session restoration in kubectl-ai. [Genkit #5994](https://github.com/genkit-ai/genkit/pull/5994) · [kubectl-ai #683, draft](https://github.com/gke-labs/kubectl-ai/pull/683)
 
 ## Projects
 
-- [Contribution Journal](https://github.com/hugosmoreira/contribution-journal) — turns public pull-request evidence into editable contribution timelines, problem-solution maps, and review stories.
-- [Qwen3.8-27B multi-machine benchmark](https://github.com/hugosmoreira/qwen38-27b-multi-machine-benchmark-comparison) — provides a reproducible, evidence-backed comparison of GGUF inference across independently measured machines.
+- **Housing Navigator** — Independent directory for affordable housing, assistance programs, and waitlist updates in Oregon and Washington. [Live site](https://housingnavigator.us/) · [Source](https://github.com/hugosmoreira/HousingNavigator)
+- **AI Model Benchmarking** — Reproducible Qwen3.8-27B inference comparisons across RTX 4090 and RTX 4070 Ti systems. [Data and methodology](https://github.com/hugosmoreira/qwen38-27b-multi-machine-benchmark-comparison)
+- **Evoxion** — An AI-powered reading and accessibility project focused on interacting with documents.
+- [SUG World Tour](https://www.sugworldtour.com/)
 
-## AI Engineering
+## Research interests
 
-I'm currently building skills in:
+I research autonomous and multi-agent orchestration, integration through the Model Context Protocol (MCP), and AI red teaming. I’m also exploring post-quantum cybersecurity, cryptographic agility, and accessibility in AI-assisted public services.
 
-- LLM-powered application features and API integrations
-- Agent and tool-use workflows
-- Model Context Protocol (MCP)
-- Prompt design and structured outputs
-- Automated evaluation, regression testing, and reliability
-- Google Genkit and Agent Development Kit (ADK)
+## Technical expertise
 
-My focus is on connecting AI models to useful products, tools, and well-tested software—not on claiming deep ML research experience.
+- **Application engineering** — TypeScript, JavaScript, React, Next.js, Vite, Node.js, PostgreSQL, and Supabase
+- **AI engineering** — Python, model APIs, local inference, MCP, structured outputs, and evaluation harnesses
+- **Infrastructure and reliability** — Go contributions, Kubernetes and Helm, GitHub Actions, browser testing, and security regression tests
 
-## Technologies
+## Professional experience
 
-**Core:** `TypeScript` · `JavaScript` · `React` · `Next.js` · `Vite` · `Node.js`
+**Home Forward, 2022–present** — Frontline housing assistance, enterprise application support, and public-sector technology.
 
-**Data and mobile:** `Supabase` · `PostgreSQL` · `React Native`
+**Web Studio Labs** — I run a software studio building client web and mobile applications, SaaS products, and AI integrations.
 
-**AI and tooling:** `Genkit` · `ADK` · `MCP` · `LLM APIs` · `GitHub Actions`
+## Contact
 
-**Also exploring:** `Python` · `Go` · `Rust`
-
-## Areas of Interest
-
-- Applied AI and LLM application engineering
-- Open-source software
-- Developer tooling and automation
-- Full-stack product development
-- Application security and reliability
-- Web accessibility
-- Mobile development
-- Browser games and Three.js
-
-## Opportunities
-
-I'm open to software engineering, developer tooling, applied AI, open-source collaboration, and product-development opportunities.
+For open-source collaboration or client projects, reach me through the studio or on X. [Web Studio Labs](https://webstudiolabs.com/) · [@hugooo](https://x.com/hugooo)
