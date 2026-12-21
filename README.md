@@ -10,6 +10,32 @@ I build and evaluate AI-powered software, contribute to open-source tooling, and
 - **Security research** — I conduct AI-assisted security assessments and build defensive controls for application authorization, generated artifacts, and evaluation infrastructure.
 - **Public-interest software** — I build Housing Navigator and explore how automation and accessible interfaces can improve access to public services.
 
+## Security research
+
+I find, prove and report vulnerabilities in open-source AI tooling, MCP servers and self-hosted web applications. Each finding goes to the maintainers privately, with a working proof of concept and a fix recommendation, and stays private until they publish.
+
+### Published security advisories
+
+Credited as reporter on each.
+
+| Date | Project | Severity | Advisory | Vulnerability | Fixed in |
+|---|---|---|---|---|---|
+| 2026-12-21 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | High | [GHSA-7r99-wr7v-mw9r](https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-7r99-wr7v-mw9r) | A service token with `mcp:write` or `api:write` could make `nginx -t` load a file of its choice as root | 3.0.9 |
+| 2026-12-21 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | Medium | [GHSA-fpv9-q72v-fgrc](https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-fpv9-q72v-fgrc) | A read-only `api:read` service token received plugin probe credentials from the site health check API | 3.0.9 |
+| 2026-12-21 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | Medium | [GHSA-8f3g-q7q2-4w6r](https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-8f3g-q7q2-4w6r) | The node relay returned a child node's backup storage credentials to service tokens | 3.0.9 |
+| 2026-12-20 | [obsidian-sync-mcp](https://github.com/es617/obsidian-sync-mcp) | High | [GHSA-pvcr-c8hh-6qh3](https://github.com/es617/obsidian-sync-mcp/security/advisories/GHSA-pvcr-c8hh-6qh3) | The password lockout did not cover the static Bearer route on `/mcp`, so the access token could be guessed without limit or log | 0.15.3 |
+
+CVE numbers have been requested by the maintainers and will be added as they are assigned.
+
+**In coordinated disclosure:** more than ten further reports are with maintainers and vendors through GitHub private vulnerability reporting, HackerOne and the Eclipse Foundation security team. Details stay private until each one is published.
+
+### How I work
+
+- **Variant and incomplete-fix analysis.** I read recent advisories and patches, then look for the same mistake in the code paths the fix did not cover.
+- **Proof before report.** Each finding is reproduced in an isolated Docker lab on the latest release, with negative controls, a stand-alone proof-of-concept script and captured evidence.
+- **Clear reports.** Root cause, affected versions, CVSS vector, CWE, impact, and a fix recommendation the maintainer can act on.
+- **Scope.** Open-source code and my own lab installs only, coordinated disclosure, and AI assistance stated in every report.
+
 ## Open-source contributions
 
 Through December 3, 2026, my GitHub profile showed **1,540 contributions** for the year. I opened **65 upstream pull requests across 44 public repositories** in 2026, including **37 merged**, **22 open**, and **6 closed without a merge**. My all-time public upstream record is **77 pull requests**, including **49 merged**. [GitHub contribution calendar](https://github.com/users/hugosmoreira/contributions?from=2026-01-01&to=2026-12-31) · [Public pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Ahugosmoreira&type=pullrequests)
