@@ -56,7 +56,7 @@ Open proposals include compact prompt-schema export in Genkit and Ollama session
 
 - **Housing Navigator** — Independent directory for affordable housing, assistance programs, and waitlist updates in Oregon and Washington. [Live site](https://housingnavigator.us/) · [Source](https://github.com/hugosmoreira/HousingNavigator)
 - **AI Model Benchmarking** — Reproducible Qwen3.8-27B inference comparisons across RTX 4090 and RTX 4070 Ti systems. [Data and methodology](https://github.com/hugosmoreira/qwen38-27b-multi-machine-benchmark-comparison)
-- **Evoxion** — An AI-powered reading and accessibility project focused on interacting with documents.
+- **Voxian.ai** — An AI-powered reading and accessibility project focused on interacting with documents.
 - [SUG World Tour](https://www.sugworldtour.com/)
 
 ## Research interests
